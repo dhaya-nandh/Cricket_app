@@ -1,14 +1,91 @@
-<Doctype html>
-  <head>
-    <title>Cricket Score counting</title>
-  </head>
-  <body>
-    <span class="container">
-      <input type="number"placeholder="enter the runs" id="score"/>
-      <button class="add-btn">Add</button>
-      
-     <p> <h3 class="runs">0</h3>/<h3 class="wickets">
-     0</h3></p> 
-    </span>
-  </body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Scoreboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header class="top-header">
+        <h2>🏏 CRICKET LIVE</h2>
+        <span class="live">● LIVE MATCH</span>
+    </header>
+
+    <section class="scoreboard">
+
+        <div class="team">
+            <div class="flag">🇮🇳</div>
+            <div>
+                <h2>INDIA</h2>
+                <p>HOME TEAM</p>
+            </div>
+        </div>
+
+        <div class="main-score">
+            <div class="score">
+                <span id="total">0</span>
+                <span class="slash">/</span>
+                <span id="wicket">0</span>
+            </div>
+            <p class="overs">OVERS <span id="overs">0.0</span></p>
+        </div>
+
+        <div class="opponent">
+            <div class="flag">🇦🇺</div>
+            <h3>AUSTRALIA</h3>
+            <p>OPPOSITION</p>
+        </div>
+
+        <div class="match-stats">
+            <div>
+                <p>RUN RATE</p>
+                <h3 id="crr">0.00</h3>
+            </div>
+            <div>
+                <p>EXTRAS</p>
+                <h3 id="extras">0</h3>
+            </div>
+            <div>
+                <p>BALLS</p>
+                <h3 id="balls">0</h3>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="scoring-section">
+
+        <h3>UPDATE MATCH SCORE</h3>
+
+        <input type="number" id="score"
+               placeholder="Enter runs"
+               min="0" step="1">
+
+        <div class="buttons">
+            <button class="run" onclick="runbtn()">RUNS</button>
+            <button class="wicket" onclick="wicketsbtn()">WICKET</button>
+            <button class="wide" onclick="widebtn()">WIDE</button>
+            <button class="noball" onclick="noballbtn()">NO BALL</button>
+            <button class="byes" onclick="byesbtn()">BYES</button>
+        </div>
+
+        <p id="message">Waiting for match to start...</p>
+
+        <button class="reset" onclick="resetScore()">
+            RESET MATCH
+        </button>
+
+    </div>
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
 </html>

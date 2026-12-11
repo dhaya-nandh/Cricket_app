@@ -1,0 +1,253 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071426;
+    color: white;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.app {
+    max-width: 850px;
+    margin: auto;
+}
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #102c4e;
+    border-radius: 10px 10px 0 0;
+}
+
+.top-header h2 {
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+.live {
+    background: #d92e42;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.match-info {
+    background: #174779;
+    text-align: center;
+    padding: 20px;
+}
+
+.match-info p {
+    color: #b8d8ff;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.match-info h3 {
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.scoreboard {
+    background: linear-gradient(120deg, #123e6c, #071e3a);
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.team {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.flag {
+    font-size: 38px;
+}
+
+.team h2, .opponent h3 {
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+
+.team p, .opponent p {
+    color: #9db8d6;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.main-score {
+    margin: 20px 0;
+}
+
+.score {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: clamp(65px, 13vw, 95px);
+    font-weight: bold;
+    color: #fff;
+}
+
+.slash {
+    color: #f4c542;
+}
+
+.overs {
+    font-size: 16px;
+    color: #b7d5f4;
+    margin-top: 5px;
+}
+
+.opponent {
+    margin-bottom: 25px;
+}
+
+.opponent .flag {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.match-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid #41668d;
+    padding-top: 20px;
+    gap: 10px;
+}
+
+.match-stats p {
+    color: #9db8d6;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.match-stats h3 {
+    font-size: 22px;
+    color: #f4c542;
+}
+
+.scoring-section {
+    background: #10233b;
+    padding: 25px;
+    border-radius: 0 0 10px 10px;
+}
+
+.scoring-section h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    background: #071426;
+    color: white;
+    border: 1px solid #466487;
+    border-radius: 7px;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+input:focus {
+    outline: 2px solid #f4c542;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 14px 8px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+.run {
+    background: #138a54;
+    color: white;
+}
+
+.wicket {
+    background: #dc3545;
+    color: white;
+}
+
+.wide {
+    background: #e5a322;
+    color: white;
+}
+
+.noball {
+    background: #277bd1;
+    color: white;
+}
+
+.byes {
+    background: #8055bd;
+    color: white;
+}
+
+#message {
+    color: #f4c542;
+    text-align: center;
+    margin: 18px 0;
+    font-size: 13px;
+}
+
+.reset {
+    background: #334b68;
+    color: white;
+    width: 100%;
+}
+
+footer {
+    text-align: center;
+    color: #728ba8;
+    font-size: 11px;
+    padding: 18px;
+}
+
+@media(max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .top-header h2 {
+        font-size: 17px;
+    }
+
+    .scoreboard {
+        padding: 25px 10px;
+    }
+
+    .scoring-section {
+        padding: 18px;
+    }
+
+    button {
+        font-size: 11px;
+        padding: 13px 5px;
+    }
+}
